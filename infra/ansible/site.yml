@@ -1,0 +1,9 @@
+
+---
+- name: Deploy tekne_tools
+  hosts: all
+  become: yes
+  vars:
+    app_name: tekne_tools
+  roles:
+    - app

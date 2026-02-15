@@ -1,0 +1,7 @@
+
+---
+# Example task placeholder
+- name: Ensure python3 is installed
+  package:
+    name: python3
+    state: present
